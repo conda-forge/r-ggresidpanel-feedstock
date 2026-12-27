@@ -3,7 +3,7 @@
 
 package:
   name: r-ggresidpanel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca49e4cccbd9886cd8ee8b0211e080ac90611c58f50ff7e55f740c71a9665acd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
